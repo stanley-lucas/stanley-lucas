@@ -1,52 +1,26 @@
-<div align="center">
+# Hi, I'm Stanley Lucas
 
-# Stanley Lucas
-### Computer Engineer · Air Traffic Controller
+Computer engineer and air traffic controller in Curitiba, Brazil. I turn problems from demanding day-to-day work into software people can use.
 
-*Building tools where data reliability is non-negotiable.*
+### What I do
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-stanley--lucas-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/stanley-lucas-dev/)
-[![Location](https://img.shields.io/badge/📍-Curitiba,_Brazil-lightgrey?style=flat)](https://github.com/stanley-lucas)
+- **Find the real problem.** I talk to the people doing the job and decide what the first version needs.
+- **Build with AI.** Prototypes, working tools and teams of AI agents with separate roles. I review what they deliver.
+- **Keep live operations running.** Radar approach controller since 2019.
+- **Teach.** I trained 10+ controllers to full qualification and teach aeronautical English (ICAO Level 6).
 
-</div>
+**Tools:** Python, SQL/PostgreSQL, FastAPI, Streamlit, Docker, Claude, and AI-assisted TypeScript.
 
----
+### Some projects
 
-## About Me
+| Project | What it does |
+|---|---|
+| [Falcon 9 Telemetry Dashboard](https://github.com/stanley-lucas/falcon9-telemetry-dashboard) | Pipeline, API and dashboard for historical launches |
+| [ArbitFlux](https://stanley-lucas.github.io/projects/#arbitflux) | Stock, sales and profit for Amazon resellers. Alpha, going open source |
+| [Stan Space](https://stanley-lucas.github.io) | My site and build logs |
 
-I’m a Computer Engineer with a background in Air Traffic Control — an environment where system failures have real-world consequences and data integrity is non-negotiable. That experience shaped the way I approach software engineering: prioritizing reliability, observability, resilience, and precision from the ground up.
+### Find me
 
-Today, I’m building open-source tools at the intersection of aerospace and data engineering, with a long-term goal of contributing to mission-critical software for aviation and space systems.
+[Website](https://stanley-lucas.github.io) · [LinkedIn](https://www.linkedin.com/in/stanley-mairon-lucas/) · [X](https://x.com/stanleylucasatc)
 
-**Based in Curitiba, Brazil · Open to international opportunities**
-
----
-
-## 🛠 Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat&logo=nuxt&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<!-- ![Stanley's GitHub Stats](https://github-readme-stats.vercel.app/api?username=stanley-lucas&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stanley-lucas&layout=compact&theme=dark&hide_border=true) -->
-![GitHub Streak](https://streak-stats.demolab.com?user=stanley-lucas&theme=dark&hide_border=true)
-![Trophy](https://github-profile-trophy.vercel.app/?username=stanley-lucas&theme=darkhub&no-frame=true&row=1)
-
-</div>
-
----
-
-<div align="center">
-<sub>Building at the intersection of aerospace, data, and safety-critical systems.</sub>
-</div>
+Open to international opportunities.
