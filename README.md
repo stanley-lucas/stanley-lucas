@@ -5,7 +5,7 @@ I'm a computer engineer, air traffic controller, and co-founder of [SARCORPS](ht
 ## What I work on
 
 - **Air traffic control:** I have seven years of experience in approach control.
-- **Search and rescue technology:** At SARCORPS, I work as QA Lead / Test Engineer on technology and services for search and rescue.
+- **Search and rescue technology:** At SARCORPS, I lead [Atena](https://www.sarcorps.com.br/pt/solucoes/atena), a platform for multi-agency disaster and emergency operations, and also work on [Ísis](https://www.sarcorps.com.br/pt/solucoes/isis), which supports search and rescue mission coordination.
 - **Product and software:** I turn problems from demanding work into tools people can use, then improve them through testing and feedback.
 - **AI and agents:** I experiment with AI-assisted development and agent workflows, and review what they produce.
 - **Aviation English:** I teach aeronautical English and hold ICAO English Level 6.
