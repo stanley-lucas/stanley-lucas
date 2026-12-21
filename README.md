@@ -15,7 +15,6 @@ I'm a computer engineer, air traffic controller, and co-founder of [SARCORPS](ht
 | Project | What it is |
 |---|---|
 | [SARCORPS](https://www.sarcorps.com.br/pt) | Search and rescue technology, specialist services, and operational expertise. |
-| [Stan Toolkit](https://github.com/stanley-lucas/stan-toolkit) | Standards, commands, and templates for working across AI coding tools. |
 | [Falcon 9 Telemetry Dashboard](https://github.com/stanley-lucas/falcon9-telemetry-dashboard) | A project exploring a data pipeline and dashboard for historical Falcon 9 launches. |
 | [Personal site](https://stanley-lucas.github.io) | Notes and projects. |
 
